@@ -1,0 +1,16 @@
+{
+  "name": "studyzenith",
+  "version": "1.0.0",
+  "description": "StudyZenith - Premium Educational Platform by Rajeev Kumar",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend && npm install --prefix admin",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:admin": "npm run dev --prefix admin",
+    "seed": "npm run seed --prefix backend",
+    "build:frontend": "npm run build --prefix frontend",
+    "build:admin": "npm run build --prefix admin"
+  },
+  "author": "Rajeev Kumar",
+  "license": "MIT"
+}
